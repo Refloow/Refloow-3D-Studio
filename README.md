@@ -225,4 +225,23 @@ To ensure stable modeling, sculpting, and rendering performance, the following s
 | **GPU** | A graphics driver that supports WebGL 2. **Fast preview** reduces the number of pixels drawn on heavier scenes. |
 | **RAM** | Dense meshes, undo history, and painted parts use more memory. Each textured part uses a 1024 or 2048 px square map. |
 | **CPU** | Geometry edits and mesh operations run locally. Higher triangle counts require more work per edit. |
-| **Storage
+| **Storage** | Space for the application, editable `.refloow` project backups, texture maps, and exported models. |
+
+Studio currently supports up to 200,000 triangles per editable part. Subdividing a whole part once multiplies its triangle count by four—if you only need extra detail in one area, select and subdivide that region first.
+
+## License (Community Edition)
+
+This project (Community Edition) is licensed under the **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)**. This ensures that the software remains open source and that improvements made by the community are shared back with the public.
+
+This version is available for individuals, students, artists, and anyone interested in 3D modeling under the terms of the GNU Affero General Public License v3.0 (AGPL-3.0).
+
+## Contact & Support
+
+* **Founder:** Veljko Vuckovic
+* **Website:** [refloow.com](https://refloow.com)
+* **All social links:** [linktree](https://linktr.ee/Refloow)
+* **Official community Telegram:** [link](https://t.me/+LC9l6d-Jhco2NTU0)
+* **Official community Discord:** [link](https://discord.com/invite/nNSDPvKBjt)
+* **Email:** contact@refloow.com
+
+---
