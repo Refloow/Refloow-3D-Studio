@@ -18,7 +18,7 @@ Refloow 3D Studio Official GitHub Repository
 meow meow, build good very big models, written in rust, professional results, 0 learning needed!
 
 <p align="left">
-  <a href="https://apps.microsoft.com/detail/9NFLPQ45J84V">
+  <a href="https://apps.microsoft.com/detail/9NBFF1KNP07S">
     <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Find Refloow 3D Studio on Microsoft Store" height="45" />
   </a>
   <a href="https://snapcraft.io/refloow-3d-studio">
