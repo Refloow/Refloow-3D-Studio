@@ -15,7 +15,9 @@ Refloow 3D Studio Official GitHub Repository
 ![Views](https://hitscounter.dev/api/hit?url=https%3A%2F%2Fgithub.com%2FRefloow%2FRefloow-3D-Studio&label=Views&icon=eye-fill&color=%23198754&message=&style=flat&tz=UTC)
 [![Discord](https://img.shields.io/badge/Discord-Refloow-5865F2)](https://discord.com/invite/nNSDPvKBjt)
 
-meow meow, build good very big models, written in rust, ai prompt to make model, professional results, 0 learning needed!
+meow meow, build good very big models, written in rust, professional results, 0 learning needed!
+
+<img width="1917" height="1026" alt="Screenshot 2026-12-27 023604" src="https://github.com/user-attachments/assets/d0f0daf0-c9ec-4466-ad50-1012d0601ebd" />
 
 We don't use Blender around here. Its name definitely fits, because one wrong button press destroys your model just like an actual blender. Here, feel like Michelangelo he didn't need microwaves and kitchen appliances to make good 3D art!
 
