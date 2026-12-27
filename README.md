@@ -37,6 +37,12 @@ We don't use Blender around here. Its name definitely fits, because one wrong bu
 ### Links
 [**Resources and socials**](https://linktr.ee/Refloow) | [**Report a Bug / Request Feature**](https://github.com/Refloow/Refloow-3D-Studio/issues) | [**Other Refloow Software**](https://refloow.com/open-source-software) | [**Community Discord Server**](https://discord.com/invite/nNSDPvKBjt)
 
+| **SCULPT** | **ANIMATE** |
+| :---: | :---: |
+| <img width="1913" height="1027" alt="Screenshot 2026-12-27 024307" src="https://github.com/user-attachments/assets/8f4cce56-d22d-4d7b-b59a-992cf85e7de2" />| <img width="1911" height="1027" alt="Screenshot 2026-12-27 024344" src="https://github.com/user-attachments/assets/c677f9eb-7961-4d15-886b-0fa0f395c0e8" /> |
+| **TEXTURE** | **EDIT** |
+| <img width="1912" height="1030" alt="Screenshot 2026-12-27 024706" src="https://github.com/user-attachments/assets/1185898a-eb5d-4a96-8595-f56c06a5d604" /> | <img width="2542" height="1371" alt="Screenshot 2026-12-27 031859" src="https://github.com/user-attachments/assets/87b52c64-004c-42c3-9389-d211d7442906" /> |
+
 ## Features
 
 ### Privacy & Freedom
