@@ -17,10 +17,6 @@ Refloow 3D Studio Official GitHub Repository
 
 meow meow, build good very big models, written in rust, professional results, 0 learning needed!
 
-<img width="1917" height="1026" alt="Screenshot 2026-12-27 023604" src="https://github.com/user-attachments/assets/d0f0daf0-c9ec-4466-ad50-1012d0601ebd" />
-
-We don't use Blender around here. Its name definitely fits, because one wrong button press destroys your model just like an actual blender. Here, feel like Michelangelo he didn't need microwaves and kitchen appliances to make good 3D art!
-
 <p align="left">
   <a href="https://apps.microsoft.com/detail/9NFLPQ45J84V">
     <img src="https://get.microsoft.com/images/en-us%20dark.svg" alt="Find Refloow 3D Studio on Microsoft Store" height="45" />
@@ -29,6 +25,10 @@ We don't use Blender around here. Its name definitely fits, because one wrong bu
     <img src="https://snapcraft.io/static/images/badges/en/snap-store-black.svg" alt="Get it from the Snap Store" height="45" />
   </a>
 </p>
+
+<img width="1917" height="1026" alt="Screenshot 2026-12-27 023604" src="https://github.com/user-attachments/assets/d0f0daf0-c9ec-4466-ad50-1012d0601ebd" />
+
+We don't use Blender around here. Its name definitely fits, because one wrong button press destroys your model just like an actual blender. Here, feel like Michelangelo he didn't need microwaves and kitchen appliances to make good 3D art!
 
 > [!IMPORTANT]
 > If you find this tool useful, leave a star on GitHub (it is free) to support my work and help others discover the software.
