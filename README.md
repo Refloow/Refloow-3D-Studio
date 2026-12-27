@@ -229,7 +229,7 @@ To ensure stable modeling, sculpting, and rendering performance, the following s
 | **CPU** | Geometry edits and mesh operations run locally. Higher triangle counts require more work per edit. |
 | **Storage** | Space for the application, editable `.refloow` project backups, texture maps, and exported models. |
 
-Studio currently supports up to 200,000 triangles per editable part. Subdividing a whole part once multiplies its triangle count by four—if you only need extra detail in one area, select and subdivide that region first.
+Studio currently supports up to 200,000 triangles per editable part. Subdividing a whole part once multiplies its triangle count by four if you only need extra detail in one area, select and subdivide that region first.
 
 ## License (Community Edition)
 
