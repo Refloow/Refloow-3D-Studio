@@ -5,7 +5,7 @@ Refloow 3D Studio Official GitHub Repository
 <img width="150" height="150" alt="Refloow 3D Studio cat and cube logo" src="https://github.com/user-attachments/assets/05f28325-d6cf-4b1e-adce-9e6e6e1f47e5" />
 </p>
 
-**Refloow 3D Studio** is a desktop app for 3D modeling, sculpting, texture painting, rigging, and animation. The geometry engine is written in Rust, and everything runs locally and offline.
+**Refloow 3D Studio** is a desktop app for 3D modeling, sculpting, texture painting, rigging, and animation. The geometry engine is written in Rust, and everything runs locally and offline. OPEN BETA 0.9.0
 
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.html)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D%2022.12-brightgreen)](https://nodejs.org/)
